@@ -68,4 +68,4 @@ Projektinitiative und Pflege: **Ender-gk**. Unterstützung bei der Entwicklung: 
 
 Unabhängiges Community-Projekt. Es handelt sich nicht um ein offizielles Produkt von Blackmagic Design oder OpenAI; eine Unterstützung oder Empfehlung durch diese Unternehmen wird nicht behauptet.
 
-MIT-Lizenz; siehe [LICENSE](LICENSE). Resolve-Installationsdateien, kommerzielle Komponenten, Zugangsdaten und persönliche Daten werden nicht mit diesem Projekt verteilt.
+MIT + NO CLAUDE License — Strict Edition (`MITNC-1.0-STRICT`); siehe [LICENSE](LICENSE). Resolve-Installationsdateien, kommerzielle Komponenten, Zugangsdaten und persönliche Daten werden nicht mit diesem Projekt verteilt.

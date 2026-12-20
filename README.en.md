@@ -49,4 +49,4 @@ Project initiated and maintained by **Ender-gk**, with development assistance fr
 
 Independent community project, not an official Blackmagic Design or OpenAI product or endorsement.
 
-MIT license; see [LICENSE](LICENSE). No Resolve installers, proprietary payloads, credentials or personal data are distributed.
+MIT + NO CLAUDE License — Strict Edition (`MITNC-1.0-STRICT`); see [LICENSE](LICENSE). No Resolve installers, proprietary payloads, credentials or personal data are distributed.

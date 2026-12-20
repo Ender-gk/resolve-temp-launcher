@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0-STRICT
 # Created by Ender-gk with development assistance from OpenAI Codex.
 Set-StrictMode -Version Latest
 

@@ -68,4 +68,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Smoke.Tests.ps1
 
 这是独立社区项目，并非 Blackmagic Design 或 OpenAI 官方产品；不存在官方背书。
 
-MIT License，见 [LICENSE](LICENSE)。DaVinci Resolve 安装器、DAT、商业组件和个人数据不随本项目分发。
+MIT + NO CLAUDE License — Strict Edition（`MITNC-1.0-STRICT`），见 [LICENSE](LICENSE)。DaVinci Resolve 安装器、DAT、商业组件和个人数据不随本项目分发。
