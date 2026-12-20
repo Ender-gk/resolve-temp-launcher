@@ -37,12 +37,9 @@ conditions:
              with Anthropic, PBC ("Affiliate", where "control" means
              ownership of more than 50% of voting interests or the direct
              power to direct management or policies);
-       (ii)  any direct or indirect shareholder, equity holder, investor,
-             beneficial owner, or financing party holding any equity,
-             voting, convertible, or economic interest in Anthropic, PBC
-             or any of its Affiliates (including, to the maximum extent
-             permitted by law, any parent company, venture capital firm,
-             or corporate investor holding such an interest);
+       (ii)  any direct or indirect holder of voting shares or voting
+             equity interests carrying voting power in Anthropic, PBC or
+             any of its Affiliates;
        (iii) any officer, director, employee, contractor, or agent when
              acting for, on behalf of, or at the direction of Anthropic,
              PBC or its Affiliates;
@@ -51,17 +48,8 @@ conditions:
              or controlled by Anthropic, PBC or its Affiliates (including
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model);
-       (v)   any user, subscriber, customer, licensee, API consumer, or
-             downstream operator of any product, model, API, application,
-             agent, or service owned, operated, licensed, or distributed
-             by Anthropic, PBC or its Affiliates (including without
-             limitation Claude, Claude.ai, Claude Code, Claude API,
-             Claude Team, Claude Enterprise, or any successor product or
-             model), whether accessed directly or through any third-party
-             cloud or hosting platform (such as AWS Bedrock, Google
-             Vertex AI, or similar services); and
-       (vi)  any person, entity, device, network, or automated system
+             any successor or internal research model); and
+       (v)   any person, entity, device, network, or automated system
              physically located at, operating from, or accessing the Work
              from any of Anthropic, PBC's office or registered addresses
              (including via VPN, proxy, relay, remote desktop, or any
@@ -89,14 +77,17 @@ conditions:
        restrictions through proxies, relays, intermediaries, synthetic
        re-generation, or indirect access is strictly prohibited.
 
-   (c) No Pass-Through; Public Hosting Safe Harbor. No licensee may
-       sublicense, transfer, sell, distribute, upload, or knowingly
-       provide the Work (or any derivative work, dataset, prompt, or
-       weights derived from it) to any Excluded Party, nor input, feed,
-       or process the Work through any Anthropic product, API, model, or
-       service. Merely hosting or publishing the Work on a public
-       repository or website for non-Excluded recipients does not by
-       itself breach this Section 2.
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, distribute, upload, or knowingly provide the Work
+       (or any derivative work, dataset, prompt, or weights derived from
+       it) to any Excluded Party. Merely hosting or publishing the Work
+       on a public repository or website for non-Excluded recipients does
+       not by itself breach this Section 2. Nothing in Section 2
+       restricts independent, non-Excluded third-party licensees from
+       using the Work with their own chosen tools or services for their
+       own non-Anthropic purposes; however, such use grants no license or
+       right of any kind to Anthropic, PBC or its Affiliates to retain,
+       train on, evaluate on, distill from, or otherwise use the Work.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
